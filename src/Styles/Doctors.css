@@ -1,119 +1,55 @@
-/* MAIN CONTAINER */
-.about-container {
-  font-family: 'Segoe UI', sans-serif;
-  color: #333;
-  line-height: 1.6;
-}
-
-/* BANNER */
-.about-banner {
-  background: linear-gradient(rgba(0, 123, 255, 0.7), rgba(0, 123, 255, 0.7)),
-              url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3');
-  background-size: cover;
-  background-position: center;
-  color: #fff;
-  text-align: center;
-  padding: 80px 20px;
-}
-
-.about-banner h1 {
-  font-size: 40px;
-  margin-bottom: 10px;
-}
-
-.about-banner p {
-  font-size: 18px;
-  opacity: 0.9;
-}
-
-/* CONTENT SECTION */
-.about-content {
-  max-width: 1000px;
-  margin: 50px auto;
-  padding: 0 20px;
-  text-align: center;
-}
-
-.about-content h2 {
-  font-size: 30px;
-  margin-bottom: 20px;
-  color: #007bff;
-}
-
-.about-content p {
-  margin-bottom: 15px;
-  font-size: 16px;
-}
-
-/* CARDS SECTION */
-.about-sections {
+ /* MAIN CONTAINER */
+.doctors-container {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 25px;
   padding: 40px 20px;
-  flex-wrap: wrap;
+  background: #f5f7fa;
 }
 
-.about-card {
+/* DOCTOR CARD */
+.doctor-card {
+  width: 260px;
   background: #fff;
-  padding: 25px;
-  width: 280px;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* IMAGE */
+.doctor-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
   border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  transition: 0.3s;
-  text-align: center;
 }
 
-.about-card h3 {
+/* NAME */
+.doctor-card h3 {
+  margin: 12px 0 5px;
+  font-size: 20px;
   color: #007bff;
-  margin-bottom: 10px;
 }
 
-.about-card:hover {
+/* ROLE */
+.doctor-card p {
+  font-size: 15px;
+  color: #555;
+}
+
+/* HOVER EFFECT */
+.doctor-card:hover {
   transform: translateY(-8px);
-}
-
-/* STATS SECTION */
-.about-stats {
-  display: flex;
-  justify-content: space-around;
-  background: #007bff;
-  color: white;
-  padding: 40px 20px;
-  flex-wrap: wrap;
-}
-
-.stat-box {
-  text-align: center;
-  margin: 10px 20px;
-}
-
-.stat-box h2 {
-  font-size: 32px;
-  margin-bottom: 5px;
-}
-
-.stat-box p {
-  font-size: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
 /* RESPONSIVE */
 @media (max-width: 768px) {
-  .about-banner h1 {
-    font-size: 28px;
-  }
-
-  .about-content h2 {
-    font-size: 24px;
-  }
-
-  .about-sections {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .about-stats {
-    flex-direction: column;
-    align-items: center;
+  .doctor-card {
+    width: 90%;
   }
 }
